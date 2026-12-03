@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "The Stacks",
+    "slug": "thestacks",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#f5f2eb"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.stagproductions.thestacks"
+    },
+    "android": {
+      "package": "com.stagproductions.thestacks",
+      "permissions": ["android.permission.CAMERA"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow The Stacks to scan ISBN barcodes and find book details."
+        }
+      ]
+    ]
+  }
+}
